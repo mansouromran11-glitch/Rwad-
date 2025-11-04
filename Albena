@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>رواد البناء</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    // إعدادات Firebase الخاصة بك
+    const firebaseConfig = {
+      apiKey: "AIzaSyCJG1DYWsxzkdwxBcoXFXQ37yfT1BMYW3g",
+      authDomain: "rwadalbena-3df00.firebaseapp.com",
+      projectId: "rwadalbena-3df00",
+      storageBucket: "rwadalbena-3df00.firebasestorage.app",
+      messagingSenderId: "511170175631",
+      appId: "1:511170175631:web:a7b45df47012beddf986fa"
+    };
+    
+    firebase.initializeApp(firebaseConfig);
+    // باقي الكود هنا...
+  </script>
+</body>
+</html>
